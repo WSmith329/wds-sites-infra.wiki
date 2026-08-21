@@ -1,15 +1,13 @@
-# WDS Sites Infrastructure Wiki
-
 Documentation for the Terraform modules and client site configurations used across WDS Sites.
 
-## How this wiki is organised
+# How this wiki is organised
 
 - **[[Modules]]** — documentation for each reusable Terraform module (core and feature modules), independent of any specific site
 - **[[Sites]]** — one page per client site, listing which modules are enabled and any site-specific config
 
 To find documentation on a feature (e.g. timesheets), check the **Modules** section. To find what a specific client's site actually runs, check the **Sites** section.
 
-## Core Modules
+# Core Modules
 
 Sites use these for configuring essential resources:
 
@@ -18,7 +16,7 @@ Sites use these for configuring essential resources:
 | [[Site]] | Core resources for a website (S3, CloudFront, ACM, Route 53) - every site uses this |
 | [[API Gateway]] | Core resources for a site's API, enabling interaction between AWS resources and the React app |
 
-## Feature Modules
+# Feature Modules
 
 Optional modules — not every site has every feature:
 
@@ -28,7 +26,7 @@ Optional modules — not every site has every feature:
 
 > Add a row here whenever a new feature module is created.
 
-## Sites
+# Sites
 
 | Site | Modules Enabled |
 |---|---|
@@ -36,7 +34,7 @@ Optional modules — not every site has every feature:
 
 > Add a row here whenever a new client site is onboarded.
 
-## Adding a new feature to a site
+# Adding a new feature to a site
 
 1. Check **Modules → Features** for existing documentation on the feature
 2. If the module doesn't exist yet, create the Terraform module, then document it under **Modules → Features**
