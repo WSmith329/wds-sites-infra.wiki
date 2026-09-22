@@ -2,8 +2,8 @@ Documentation for the Terraform modules and client site configurations used acro
 
 # How this wiki is organised
 
-- **[[Modules]]** — documentation for each reusable Terraform module (core and feature modules), independent of any specific site
-- **[[Sites]]** — one page per client site, listing which modules are enabled and any site-specific config
+- **[Modules](Home#core-modules)** — documentation for each reusable Terraform module (core and feature modules), independent of any specific site
+- **[Sites](Home#sites)** — one page per client site, listing which modules are enabled and any site-specific config
 
 To find documentation on a feature (e.g. timesheets), check the **Modules** section. To find what a specific client's site actually runs, check the **Sites** section.
 
@@ -13,8 +13,8 @@ Sites use these for configuring essential resources:
 
 | Module | Purpose |
 |---|---|
-| [[Site]] | Core resources for a website (S3, CloudFront, ACM, Route 53) - every site uses this |
-| [[API Gateway]] | Core resources for a site's API, enabling interaction between AWS resources and the React app |
+| [Site](Core-Modules#site) | Core resources for a website (S3, CloudFront, ACM, Route 53) - every site uses this |
+| [[API Gateway]](Core-Modules#api-gateway) | Core resources for a site's API, enabling interaction between AWS resources and the React app |
 
 # Feature Modules
 
@@ -22,7 +22,7 @@ Optional modules — not every site has every feature:
 
 | Module | Purpose |
 |---|---|
-| [[Enquiry Form]] | *ingesting enquiries, sending out receipts to user and entries to site owner* |
+| [Enquiry Form] | *ingesting enquiries, sending out receipts to user and entries to site owner* |
 
 > Add a row here whenever a new feature module is created.
 
@@ -30,7 +30,7 @@ Optional modules — not every site has every feature:
 
 | Site | Modules Enabled |
 |---|---|
-| [[Chloe Leanne Fitness]] | Site, API Gateway, Enquiry Form |
+| [Chloe Leanne Fitness] | Site, API Gateway, Enquiry Form |
 
 > Add a row here whenever a new client site is onboarded.
 
