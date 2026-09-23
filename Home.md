@@ -22,7 +22,7 @@ Optional modules — not every site has every feature:
 
 | Module | Purpose |
 |---|---|
-| [Enquiry Form](Feature-Models#enquiry-form) | *ingesting enquiries, sending out receipts to user and entries to site owner* |
+| [Enquiry Form](Feature-Modules#enquiry-form) | *ingesting enquiries, sending out receipts to user and entries to site owner* |
 
 > Add a row here whenever a new feature module is created.
 
