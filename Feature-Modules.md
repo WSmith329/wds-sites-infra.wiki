@@ -8,8 +8,6 @@ Resources for handling the submission of an enquiry form.
 - Lambda (implements logic for handling enquiry form submissions)
 - IAM (role for Lambda with policies for interacting with S3 and SES)
 - API Gateway V2 (integration and route for receiving enquiry form submissions)
-- Route 53 (DNS)
-- SES (domain, Route53 record)
 
 **Required variables:**
 - `site_dir` - S3 directory for the site's build
@@ -29,5 +27,8 @@ Resources for handling the submission of an enquiry form.
 **Dependencies:**
 - [Site](Core-Modules#site)
 - [API Gateway](Core-Modules#api-gateway)
+
+**Notes:**
+- SES must be set up manually on AWS Console
 
 ---
