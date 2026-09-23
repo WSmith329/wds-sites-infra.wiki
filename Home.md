@@ -14,7 +14,7 @@ Sites use these for configuring essential resources:
 | Module | Purpose |
 |---|---|
 | [Site](Core-Modules#site) | Core resources for a website (S3, CloudFront, ACM, Route 53) - every site uses this |
-| [[API Gateway]](Core-Modules#api-gateway) | Core resources for a site's API, enabling interaction between AWS resources and the React app |
+| [API Gateway](Core-Modules#api-gateway) | Core resources for a site's API, enabling interaction between AWS resources and the React app |
 
 # Feature Modules
 
@@ -22,7 +22,7 @@ Optional modules — not every site has every feature:
 
 | Module | Purpose |
 |---|---|
-| [Enquiry Form] | *ingesting enquiries, sending out receipts to user and entries to site owner* |
+| [Enquiry Form](Feature-Models#enquiry-form) | *ingesting enquiries, sending out receipts to user and entries to site owner* |
 
 > Add a row here whenever a new feature module is created.
 
@@ -30,7 +30,7 @@ Optional modules — not every site has every feature:
 
 | Site | Modules Enabled |
 |---|---|
-| [Chloe Leanne Fitness] | Site, API Gateway, Enquiry Form |
+| [Chloe Leanne Fitness](Sites#chloe-leanne-fitness) | Site, API Gateway, Enquiry Form |
 
 > Add a row here whenever a new client site is onboarded.
 
